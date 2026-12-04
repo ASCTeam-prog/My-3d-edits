@@ -1,0 +1,2 @@
+Here is a Python script for smooth animation of the headlights of the Audi RS6 and BMW M5. The models themselves can be found in the releases.
+Вот скрипт на Python для плавной анимации фар Audi RS6 и BMW M5. С самими моделями можно ознакомиться в релизах.
